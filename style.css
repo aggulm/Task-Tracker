@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    font-family: "Roboto", sans-serif;
+}
+
+.card {
+    min-height: 236px;
+    min-width: 336px;
+    border-radius: 10px;
+    border: 1.5px solid #C4C4C4;
+}
+
+.card-header {
+    background-color: #FFDC40;
+    min-height: 1.75rem;
+}
+
+.card-header:first-child {
+    border-top-left-radius: 9px;
+    border-top-right-radius: 9px;
+    border-color: #FFDC40;
+}
+
+.card-body {
+    padding: .55rem 1.56rem .1rem 1.56rem;
+}
+
+.card-title {
+    font-size: 1.625rem;
+    font-weight: 900;
+}
+
+.box-button {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    padding: 0.25rem 0 .3rem;
+}
+
+#todoAddButton {
+    font-size: 14px;
+    background-color: #833AE0;
+    border-radius: 71px;
+    color: #FFFFFF;
+    min-width: 150px;
+    min-height: 42px;
+    border: none;
+}
+
+#todoPlusButton {
+    background-color: #9953F1;
+    border: none;
+    color: #FFFFFF;
+    border-radius: 50%;
+    min-height: 42px;
+    min-width: 42px;
+    position: absolute;
+    left: 4rem;
+}
+
+#todoName:focus {
+    outline: none;
+    box-shadow: none;
+    border: 2px solid #C4C4C4;
+}
+
+#todoName {
+    padding-right: 3.7rem;
+}
+
+.box-header {
+    display: flex;
+    justify-content: center;
+}
+
+.box-sort {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.box-sort {
+    margin: .5rem 0.3rem 0.875rem 0;
+}
+
+.box-input {
+    position: relative;
+    margin-bottom: 1rem;
+}
+
+.delete-item {
+    position: absolute;
+    right: 1.875rem;
+    top: 20%;
+}
+
+.form-control {
+    border: 1.5px solid #C4C4C4;
+    border-radius: 10px;
+    max-height: 34px;
+    max-width: 286px;
+}
+
+.list-group {
+    border: 1.5px solid #C4C4C4;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+    display: none;
+}
+
+.div-group-item {
+    position: relative;
+    padding: .625rem 1.875rem .625rem 1.69rem;
+
+    display: flex;
+    align-items: flex-start;
+}
+
+.todo-number {
+    flex-shrink: 0;
+    text-align: right;
+}
+
+.list-item {
+    list-style: none;
+    max-width: 200px;
+    word-wrap: break-word;
+    padding-right: .9rem;
+}
+
+.delete-li-item {
+    position: absolute;
+    right: 1.875rem;
+    top: 14px;
+}
+
+.hidden {
+    display: none;
+}

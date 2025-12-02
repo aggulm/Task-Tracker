@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Tracker</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div
+      class="container d-flex justify-content-center align-items-center min-vh-100"
+    >
+      <div class="card">
+        <div class="card-header"></div>
+        <div class="card-body">
+          <div class="box-header">
+            <h5 class="card-title">To-Do List</h5>
+          </div>
+
+          <div class="box-sort">
+            <a href="#">
+              <img
+                src="./images/down gray.svg"
+                alt="gray down icon"
+                class="sort-list"
+                id="sortDownGray"
+              />
+              <img
+                src="./images/up gray.svg"
+                alt="gray up icon"
+                class="sort-list hidden"
+                id="sortUpGray"
+              />
+            </a>
+          </div>
+
+          <form id="todoAddForm">
+            <div class="box-input">
+              <input
+                type="text"
+                class="form-control"
+                id="todoName"
+                aria-describedby="todoAddButton"
+              />
+              <a href="#">
+                <img
+                  src="./images/gray delete button.svg"
+                  alt="gray delete button"
+                  class="delete-item"
+                />
+              </a>
+            </div>
+
+            <ul class="list-group"></ul>
+
+            <div class="box-button">
+              <button id="todoPlusButton" type="button">+</button>
+              <button id="todoAddButton" type="submit">Add</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+      integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.min.js"
+      integrity="sha384-RuyvpeZCxMJCqVUGFI0Do1mQrods/hhxYlcVfGPOfQtPJh0JCw12tUAZ/Mv10S7D"
+      crossorigin="anonymous"
+    ></script>
+    <script src="app.js"></script>
+  </body>
+</html>
